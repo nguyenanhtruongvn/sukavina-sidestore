@@ -24,6 +24,14 @@
       ],
       "versions": [
         {
+          "version": "1.1.51",
+          "date": "2026-12-15T13:29:26Z",
+          "localizedDescription": "Sukavina 1.1.51, build 171.",
+          "downloadURL": "https://github.com/nguyenanhtruongvn/sukavina-sidestore/releases/download/v1.1.51/Sukavina.ipa",
+          "size": 21916346,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.1.50",
           "date": "2026-12-15T13:10:23Z",
           "localizedDescription": "Sukavina 1.1.50, build 170.",
@@ -37,14 +45,6 @@
           "localizedDescription": "Sukavina 1.1.49, build 168.",
           "downloadURL": "https://github.com/nguyenanhtruongvn/sukavina-sidestore/releases/download/v1.1.49/Sukavina.ipa",
           "size": 9568462,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.1.48",
-          "date": "2026-11-27T04:04:12Z",
-          "localizedDescription": "Sukavina 1.1.48, build 167.",
-          "downloadURL": "https://github.com/nguyenanhtruongvn/sukavina-sidestore/releases/download/v1.1.48/Sukavina.ipa",
-          "size": 9568465,
           "minOSVersion": "17.0"
         }
       ]
